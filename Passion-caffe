@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Passion Caffe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #faf7f4;
+      color: #333;
+    }
+    header {
+      background: #6f3b1e;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+    .item {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      width: 220px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>☕ Passion Caffe</h1>
+  <p>Where Coffee Meets Passion</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Passion Caffe is a cozy place for coffee lovers.
+    We serve high-quality coffee, fresh drinks, and delicious snacks
+    in a warm and friendly atmosphere.
+  </p>
+</section>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <div class="menu">
+    <div class="item">
+      <h3>Espresso</h3>
+      <p>Strong & rich coffee</p>
+    </div>
+    <div class="item">
+      <h3>Cappuccino</h3>
+      <p>Perfectly balanced & creamy</p>
+    </div>
+    <div class="item">
+      <h3>Latte</h3>
+      <p>Smooth milk & coffee</p>
+    </div>
+    <div class="item">
+      <h3>Pastries</h3>
+      <p>Fresh every day</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Addis Ababa, Ethiopia</p>
+  <p>📞 +251 9XX XXX XXX</p>
+  <p>📧 info@passion-caffe.com</p>
+</section>
+
+<footer>
+  <p>© 2025 Passion Caffe. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
